@@ -1,0 +1,12 @@
+{
+  "name": "finance",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c yellow,cyan \"npm:start:backend\" \"npm:start:frontend\"",
+    "start:backend": "npm --prefix finance-backend start",
+    "start:frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
